@@ -1,0 +1,1 @@
+The way human thinks , i wanted to parse the sentences as like it,
